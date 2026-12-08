@@ -17,26 +17,6 @@
 
 ## 👨‍💻 About Me
 
-```python
-class Raihan:
-    def __init__(self):
-        self.name = "Raihan Rasheed"
-        self.education = "B.Tech Computer Science & Business Systems"
-        self.college = "CCE Irinjalakuda"
-        self.interests = [
-            "Software Development",
-            "Web Development",
-            "Data Analytics",
-            "Business Intelligence"
-        ]
-        self.languages = ["Python", "C++", "R"]
-        self.tools = ["Power BI", "Tableau", "Excel", "Pandas"]
-
-    def currently_working_on(self):
-        return "Improving my technical and problem-solving skills"
-
-me = Raihan()
-```
 
 - 🎓 B.Tech CSBS student at CCE Irinjalakuda.
 - 💻 Interested in software and web development.
@@ -97,7 +77,7 @@ me = Raihan()
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake Animation"/>
+<img src="https://raw.githubusercontent.com/raihanmohamed/raihanmohamed/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake Animation"/>
 
 </div>
 
