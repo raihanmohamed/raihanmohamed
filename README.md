@@ -9,7 +9,7 @@
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=for-the-badge&color=00d4ff&label=PROFILE+VIEWS"/>
+<img src="https://komarev.com/ghpvc/?username=raihanmohamed&style=for-the-badge&color=00d4ff&label=PROFILE+VIEWS"/>
 
 </div>
 
@@ -18,11 +18,10 @@
 ## 👨‍💻 About Me
 
 
-- 🎓 B.Tech CSBS student at CCE Irinjalakuda.
-- 💻 Interested in software and web development.
-- 📊 Exploring data analytics and business intelligence.
-- 🧠 Interested in combining technology with business thinking.
-- 🚀 Constantly learning, experimenting and building projects.
+I'm a Computer Science and Business Systems student at **CCE Irinjalakuda**, passionate about programming, web development, data analytics, and the intersection of technology and business.
+Currently focused on strengthening my technical skills, exploring new technologies, and building practical projects.
+
+
 
 ---
 
