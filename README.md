@@ -2,7 +2,7 @@
 <!-- ANIMATED HEADER -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,30:1A0505,70:5C1010,100:050505&height=220&section=header&text=RAIHAN&fontSize=60&fontColor=ffffff&fontAlignY=40&desc=Developer%20%7C%20Tech%20Enthusiast%20%7C%20CSBS%20Student&descAlignY=60&descSize=16&animation=fadeIn" width="100%"/>
+[<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,30:1A0505,70:5C1010,100:050505&height=220&section=header&text=RAIHAN&fontSize=60&fontColor=ffffff&fontAlignY=40&desc=Developer%20%7C%20Tech%20Enthusiast%20%7C%20CSBS%20Student&descAlignY=60&descSize=16&animation=fadeIn" width="100%"/>](https://capsule-render.vercel.app/api?type=venom&height=300&color=gradient&section=header&reversal=false&text=RAIHAN&textBg=false&fontSize=72&fontAlign=47&fontAlignY=47&animation=fadeIn&rotate=0&strokeWidth=0&desc=Developer+%7C+Data+Analyst+%7C+Tech+Enthusiast&descSize=25&descAlign=50&descAlignY=61)
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2500&pause=900&color=008000&center=true&vCenter=true&width=650&lines=Hey+there!+I'm+Raihan+%F0%9F%91%8B;B.Tech+CSBS+Student;Developer+%7C+Data+Enthusiast;Building+Ideas+Into+Reality;Always+Learning+Something+New!" />
 
