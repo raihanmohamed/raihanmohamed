@@ -2,7 +2,7 @@
 <!-- ANIMATED HEADER -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:14213d,100:00d4ff&height=200&section=header&text=RAIHAN%20RASHEED&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Developer%20%7C%20Tech%20Enthusiast%20%7C%20CSBS%20Student&descAlignY=58&descSize=15" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:14213d,100:00d4ff&height=200&section=header&text=RAIHAN&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Developer%20%7C%20Tech%20Enthusiast%20%7C%20CSBS%20Student&descAlignY=58&descSize=15" width="100%"/>
 
 <!-- TYPING ANIMATION -->
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2500&pause=900&color=00D4FF&center=true&vCenter=true&width=650&lines=Hey+there!+I'm+Raihan+%F0%9F%91%8B;B.Tech+CSBS+Student;Developer+%7C+Data+Enthusiast;Building+Ideas+Into+Reality;Always+Learning+Something+New!" />
