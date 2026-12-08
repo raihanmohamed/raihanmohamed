@@ -114,8 +114,6 @@ My goal is to combine technical knowledge with business thinking to build meanin
 ![](https://streak-stats.demolab.com/?user=raihanmohamed&theme=github_dark&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=raihanmohamed&theme=github_dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=raihanmohamed&theme=shadow_green&no-frame=true&no-bg=false&margin-w=4)
 
 
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
