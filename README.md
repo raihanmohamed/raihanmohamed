@@ -140,5 +140,5 @@ My goal is to combine technical knowledge with business thinking to build meanin
 <img src="https://github-contributor-stats.vercel.app/api?username=raihanmohamed&limit=5&theme=cobalt&combine_all_yearly_contributions=true" width="80%"/>
 
 </div>
+<img src="https://vercel.app" width="100%"/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:090014,50:24113D,100:090014&height=200&section=header&text=RAIHAN&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=42&desc=Developer%20%7C%20Tech%20Enthusiast%20%7C%20CSBS%20Student&descAlignY=65&descSize=15" width="100%"/>
