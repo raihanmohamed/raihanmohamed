@@ -20,12 +20,13 @@
 
 I'm a Computer Science and Business Systems student at **CCE Irinjalakuda**, passionate about programming, web development, data analytics, and the intersection of technology and business.
 Currently focused on strengthening my technical skills, exploring new technologies, and building practical projects.
+My goal is to combine technical knowledge with business thinking to build meaningful, efficient, and data-driven solutions.
 
 
 
 ---
 
-## ⚡ Tech Stack & Skills
+## Tech Stack & Skills
 
 ### Programming Languages
 
@@ -60,9 +61,9 @@ Currently focused on strengthening my technical skills, exploring new technologi
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=050505&title_color=00d4ff&icon_color=00d4ff&text_color=ffffff"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=raihanmohamed&show_icons=true&theme=tokyonight&hide_border=true&bg_color=050505&title_color=00d4ff&icon_color=00d4ff&text_color=ffffff"/>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=050505&title_color=00d4ff&text_color=ffffff"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=raihanmohamed&layout=compact&theme=tokyonight&hide_border=true&bg_color=050505&title_color=00d4ff&text_color=ffffff"/>
 
 <br/>
 
@@ -72,7 +73,7 @@ Currently focused on strengthening my technical skills, exploring new technologi
 
 ---
 
-## 🐍 Contribution Activity
+## Contribution Activity
 
 <div align="center">
 
@@ -85,10 +86,10 @@ Currently focused on strengthening my technical skills, exploring new technologi
 ## 🌐 Connect With Me
 
 <p align="left">
-<a href="https://github.com/YOUR_USERNAME">
+<a href="https://github.com/raihanmohamed">
 <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-<a href="https://linkedin.com/in/YOUR_LINKEDIN">
+<a href="https://linkedin.com/in/raihan-valiyakath-9b5566377/">
 <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 </p>
@@ -116,13 +117,10 @@ Currently focused on strengthening my technical skills, exploring new technologi
 ## 🏆 GitHub Trophies
 ![](https://github-profile-trophy.vercel.app/?username=raihanmohamed&theme=shadow_green&no-frame=true&no-bg=false&margin-w=4)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00d4ff,50:14213d,100:050505&height=100&section=footer"/>
 
-### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
 
 ### 🔝 Top Contributed Repo
 ![](https://github-contributor-stats.vercel.app/api?username=raihanmohamed&limit=5&theme=cobalt&combine_all_yearly_contributions=true)
 
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00d4ff,50:14213d,100:050505&height=100&section=footer"/>
