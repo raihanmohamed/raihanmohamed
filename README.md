@@ -99,7 +99,6 @@ Currently focused on strengthening my technical skills, exploring new technologi
 
 ### 💡 "Turning curiosity into code, and ideas into reality."
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00d4ff,50:14213d,100:050505&height=100&section=footer"/>
 
 </div>
 
@@ -116,6 +115,8 @@ Currently focused on strengthening my technical skills, exploring new technologi
 
 ## 🏆 GitHub Trophies
 ![](https://github-profile-trophy.vercel.app/?username=raihanmohamed&theme=shadow_green&no-frame=true&no-bg=false&margin-w=4)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00d4ff,50:14213d,100:050505&height=100&section=footer"/>
 
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
