@@ -1,5 +1,33 @@
-# 💫 About Me:
-🎓 B.Tech CSBS student at Christ College of Engineering, Irinjalakuda  <br>💻 Passionate about programming, web development, and problem solving  <br>🌱 Currently learning Frontend, Backend and Full Stack Development  <br>🚀 Interested in building real-world projects and improving my coding skills <br>
+
+# Hey, I'm Raihan 👋
+
+### B.Tech CSBS Student | Developer | Data Analytics Enthusiast
+
+I'm a Computer Science and Business Systems student at **CCE Irinjalakuda**, passionate about programming, web development, data analytics, and the intersection of technology and business.
+
+Currently focused on strengthening my technical skills, exploring new technologies, and building practical projects.
+
+### 💻 Technical Skills
+
+- **Programming:** Python, C++
+- **Web Development:** Frontend & Backend Development
+- **Data Analytics:** Pandas, R Programming
+- **Data Visualization:** Power BI, Tableau
+- **Tools:** Microsoft Excel
+- **Other Interests:** Data Processing, Data Representation, Business Analytics & Problem Solving
+
+### 🚀 Currently
+- Improving my programming and development skills.
+- Exploring data analytics and visualization.
+- Building projects and gaining practical experience.
+- Learning new technologies and expanding my knowledge.
+
+### 🎯 Goal
+To combine technical knowledge with business thinking to build meaningful, efficient, and data-driven solutions.
+
+---
+
+*"Learning, building, and improving one commit at a time."*
 
 
 ## 🌐 Socials:
