@@ -141,4 +141,4 @@ My goal is to combine technical knowledge with business thinking to build meanin
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=70&section=footer"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=111111&height=70&section=footer"/>
